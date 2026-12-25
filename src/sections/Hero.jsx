@@ -13,25 +13,22 @@ function Hero() {
             Hello, I'm <br />
             <span>Valarie Lim</span>
           </h1>
-          <h2>Junior Frontend Developer</h2>
+          <h2>Junior Full-Stack Developer</h2>
           <p>
-            Passionate about creating responsive and user-focused web applications. Experienced with ASP.NET, SQL
-            Server, HTML/CSS, and WordPress, with hands-on experience building projects using JavaScript, React, Vite,
-            Next.js, and Tailwind CSS. Currently seeking opportunities to grow as a Junior Frontend Developer or
-            Industrial Trainee.
+          Full-stack developer nearing graduation with hands-on experience building, maintaining, and deploying production web applications using React, Node.js, Express.js, JavaScript, and SQL. Experienced in RESTful APIs, role-based access control, third-party API integrations (Gemini & Telegram), and live POS system maintenance. Currently seeking a full-time Junior Full-Stack Developer role, available from 18 January 2027.
           </p>
           <div className="btn-container">
             <a href="#projects" className="btn btn-secondary">
               View Projects
             </a>
             <a
-              href="https://github.com/valarie-lim/portfolio/raw/main/valarie-lim-yee-hang-resume-intern.pdf"
+              href="https://github.com/valarie-lim/portfolio/raw/main/valarie-lim-CV.pdf"
               className="btn btn-primary"
               target="_blank"
               rel="noopener noreferrer"
               download
             >
-              Download Resume
+              Download Resume/CV
             </a>
           </div>
 

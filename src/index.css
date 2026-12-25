@@ -5,7 +5,7 @@
   --primary-text: #0f172a;
   --secondary-text: #f8fafc;
   --primary-color: #0369a1;
-  --accent-color: #86eafc;
+  --accent-color: #dff4ff;
   --btn-color: var(--primary-color);
   --shadow: #00d7fd 0 4px 15px 0.5px, #f8fafc 0 4px 6px -2px;
   --sans: system-ui, "Segoe UI", Roboto, sans-serif;
@@ -29,7 +29,7 @@
   --base-variant: #333333;
   --primary-text: #f8fafc;
   --secondary-text: #0f172a;
-  --primary-color: #86eafc;
+  --primary-color: #dff4ff;
   --accent-color: #0369a1;
   --btn-color: var(--primary-color);
   --shadow: #00d7fd 0 4px 15px 0.5px, #f8fafc 0 4px 6px -2px;

@@ -93,6 +93,11 @@ function Header() {
             </Link>
           </li>
           <li>
+            <Link to="/#experience" onClick={closeMenu} className={isSectionActive("#experience") ? "active" : ""}>
+              Experience
+            </Link>
+          </li>
+          <li>
             <Link to="/#projects" onClick={closeMenu} className={isSectionActive("#projects") ? "active" : ""}>
               Projects
             </Link>

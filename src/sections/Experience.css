@@ -1,0 +1,147 @@
+.experience-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.experience-card {
+  background: var(--base-color);
+  border: 1px solid rgba(14, 165, 233, 0.28);
+  box-shadow: 0 4px 15px 0.5px var(--base-variant);
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+  text-align: left;
+  transition: all 0.5s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.experience-card .card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.experience-card .card-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--primary-color);
+}
+
+.experience-card .company-line {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+  color: var(--primary-text);
+  text-align: left;
+}
+
+.experience-card .period-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.05rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 50px;
+  background-color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  color: var(--primary-text);
+  transition: all 0.25s ease;
+}
+
+.experience-card .period-badge:hover {
+  background-color: var(--base-color);
+  color: var(--primary-text);
+}
+
+.experience-card .card-body,
+.experience-card .left-column {
+  width: 100%;
+  text-align: left;
+}
+
+.experience-card h4 {
+  margin: 1rem 0 0.4rem;
+  text-align: left;
+}
+
+.experience-card .left-column > h4:first-child {
+  margin-top: 0;
+}
+
+.experience-card p {
+  margin: 0.25rem 0 0.75rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.experience-card .tech-stack-pill {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  margin: 0.5rem 0 1rem;
+  cursor: crosshair;
+}
+
+.experience-card .tech-stack-pill span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05rem;
+  padding: 6px 14px;
+  border-radius: 50px;
+  background-color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  color: var(--primary-text);
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+.experience-card .tech-stack-pill span:hover {
+  background-color: var(--base-color);
+  color: var(--primary-text);
+}
+
+.experience-card ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.25rem;
+  list-style-position: outside;
+  text-align: left;
+}
+
+.experience-card li {
+  line-height: 1.55;
+  text-align: left;
+}
+
+.experience-card li + li {
+  margin-top: 0.4rem;
+}
+
+.experience-card .btn-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+}
+
+@media (max-width: 640px) {
+  .experience-card {
+    padding: 1.25rem;
+  }
+
+  .experience-card .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

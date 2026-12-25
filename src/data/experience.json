@@ -1,0 +1,84 @@
+[
+  {
+    "id": "philoentree-internship",
+    "role": "Computer Science Intern",
+    "company": "Philoentree IT Digital Sdn. Bhd.",
+    "period": "19 Oct 2026 – 11 Jan 2027",
+    "type": "Internship · Project: Seri Selera POS System",
+    "desc": "Maintained and enhanced a live full-stack POS application across frontend interfaces, backend APIs, database operations, and QA.",
+    "stack": [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express.js",
+      "SQLite",
+      "RESTful APIs",
+      "Git",
+      "Coolify",
+      "Telegram Bot API",
+      "Gemini API"
+    ],
+    "highlights": [
+      "Implemented multi-role access control (RBAC), user management, logout handling, and audit logging.",
+      "Refactored backend routes into modular files and managed changes via Git branching and merging.",
+      "Built business hours validation, bulk table ordering QR code PDF export, Cashier Daily Log, and cash counter management.",
+      "Integrated an automated Telegram Daily Sales Summary bot and debugged Gemini AI receipt-scanning.",
+      "Audited database errors, pricing inconsistencies, and stock issues; proposed an RFID employee lunch allowance system approved for pilot implementation."
+    ],
+    "demo": "",
+    "github": ""
+  },
+  {
+    "id": "freelance-shopify",
+    "role": "Freelance Shopify E-Commerce Developer",
+    "company": "Independent Client Work",
+    "period": "5 Nov 2026 – Present",
+    "type": "Freelance (In progress)",
+    "desc": "Building and preparing a paid client storefront for launch with responsive UI checks and commerce configuration.",
+    "stack": ["Shopify", "Storefront Sections", "Third-Party Apps", "Responsive QA"],
+    "highlights": [
+      "Configured storefront sections, product/collection setups, and email forwarding.",
+      "Supported third-party app integration, checkout/shipping settings, and cross-device QA prior to launch."
+    ],
+    "demo": "",
+    "github": ""
+  },
+  {
+    "id": "independent-web-dev",
+    "role": "Web Development & Design Initiatives",
+    "company": "Independent",
+    "period": "2020 – Present",
+    "type": "Self-Directed Builds",
+    "desc": "Designed, built, and deployed responsive web solutions for simulated business scenarios—including e-commerce, booking systems, LMS platforms, and funnels—across both CMS/no-code tools and React-based stacks.",
+    "stack": [
+      "WordPress",
+      "Shopify",
+      "Systeme.io",
+      "Webflow",
+      "React",
+      "Next.js",
+      "Vercel",
+      "GitHub"
+    ],
+    "highlights": [
+      "Built and customized multi-page responsive sites, storefronts, and landing pages using WordPress, Shopify, and Webflow.",
+      "Configured funnels, lead-capture forms, and automated email workflows in Systeme.io.",
+      "Developed and deployed React/Next.js web builds to Vercel with version control on GitHub.",
+      "Handled responsive QA, basic SEO setup, and ongoing updates across simulated business use cases."
+    ],
+    "demo": "",
+    "github": ""
+  },
+  {
+    "id": "sweet-secret-pastry",
+    "role": "Pastry Assistant",
+    "company": "Sweet Secret Cake House, Auckland, NZ",
+    "period": "Jul 2023 – Sep 2024",
+    "type": "Hospitality / Operations",
+    "desc": "Supported high-volume commercial production in a fast-paced bakery environment.",
+    "stack": ["Time Management", "Quality Consistency", "Team Collaboration"],
+    "highlights": ["Maintained attention to detail and consistent output under tight commercial deadlines."],
+    "demo": "",
+    "github": ""
+  }
+]
