@@ -35,7 +35,7 @@
                       ))}
                     </div>
   
-                    <h4>What I Built & Shipped</h4>
+                    <h4>Highlights</h4>
                     <ul>
                       {item.highlights.map((highlight, index) => (
                         <li key={index}>{highlight}</li>
